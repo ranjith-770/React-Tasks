@@ -1,0 +1,14 @@
+#title{
+    background-color: aqua;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+}
+.item1{
+    font-size: 20px;
+}
+.foot{
+    background-color: rgb(187, 242, 187);
+    display: flex;
+    justify-content: center;
+}
