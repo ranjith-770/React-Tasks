@@ -1,0 +1,43 @@
+ h1{ 
+    display: flex;
+    justify-content: center;
+}
+#container{
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    margin-top: 100px;
+}
+.card1{
+    border: 2px solid rgb(248, 237, 237);
+    background-color: antiquewhite;
+    border-radius: 10px;
+    height: 150px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.card2{
+    border: 2px solid rgb(248, 237, 237);
+    background-color: antiquewhite;
+    border-radius: 10px;
+    height: 150px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.card3{
+    border: 2px solid rgb(248, 237, 237);
+    background-color: antiquewhite;
+    border-radius: 10px;
+    height: 150px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+} 
