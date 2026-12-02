@@ -1,0 +1,21 @@
+#all{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.boxes{
+    background-color: aqua;
+    height: 300px;
+    width : 350px;
+}
+.box{
+    /* background-color: antiquewhite; */
+    /* border: 2px solid wheat; */
+    /* height: 300px; */
+    /* width: 250px;
+    margin-top: 50px; */ 
+    display: flex;
+    flex-direction: column;
+    
+}
