@@ -1,12 +1,33 @@
-import React from 'react'
+import React  from 'react'
+import { useEffect } from 'react'
+import { useState } from 'react'
 
 const Use = () => {
+  const [name, setName] = useState("")
+  const [count, setCount] = useState(0)
+
+  useEffect(() => {
+    console.log("Component rendered")
+  })
+
+  useEffect(() =>{
+    console.log("Page loaded")
+  }, [])
+
+  useEffect(() =>{
+    document.title = name ? "Hello, " +name : "Hello, X"
+  }, [name])
+
   return (
     <div>
       <div>
-        <label>
-            <input type='text' value={name} placeholder='Type your name'>Name : </input>
-        </label>
+        <label>Name : </label>
+            <input type='text' value={name} onChange={(e) => setName(e.target.value)} placeholder='Type your name'/>
+      </div>
+
+      <div>
+       <p>Count : {count}</p>
+        <button onClick={() => setCount(count + 1)}>Increment</button>
       </div>
     </div>
   )
