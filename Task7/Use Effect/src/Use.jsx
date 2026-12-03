@@ -19,8 +19,8 @@ const Use = () => {
   }, [name])
 
   return (
-    <div>
-      <div>
+    <div className='card'>
+      <div className='first'>
         <label>Name : </label>
             <input type='text' value={name} onChange={(e) => setName(e.target.value)} placeholder='Type your name'/>
       </div>
