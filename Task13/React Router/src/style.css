@@ -1,0 +1,59 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color:rgb(159, 163, 163) ;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    font-size: 30px;
+    justify-content: space-around;
+    border: 2px solid cornflowerblue;
+    background-color:cornflowerblue ;
+    height: 100px;
+    max-width: auto;
+}
+nav a{
+    text-decoration: none;
+   padding-top: 30px;
+   color: white;
+}
+.home{
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+}
+.product{
+     display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+    gap: 20px;
+}
+.product a{
+    text-decoration: none;
+    font-size: 20px;
+    gap: 10px;
+    
+}
+.detail{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.contact{
+     display: flex;
+    justify-content: center;
+    margin-top: 70px;
+}
+.not{
+     display: flex;
+    justify-content: center;
+    margin-top: 70px;
+    font-size: 25px;
+}
