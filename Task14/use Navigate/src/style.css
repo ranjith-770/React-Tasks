@@ -1,0 +1,60 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: cornsilk;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+}
+.startbtn{
+    margin-top: 50px;
+    margin-left: 100px;
+    padding: 5px;
+    font-size: 20px;
+    border-radius: 10px;
+    background-color: chocolate;
+    border: 2px solid chocolate;
+    color: whitesmoke;
+}
+.quiz1 h1{
+    margin-left: 140px;
+}
+.quiz1 p{
+   margin-top: 20px;
+   font-size: 20px;
+}
+.quiz2 {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 18px;
+}
+.quiz3 {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.quiz3 button{
+     padding: 5px;
+    font-size: 20px;
+    border-radius: 10px;
+    background-color: chocolate;
+    border: 2px solid chocolate;
+    color: whitesmoke;
+}
+.result button{
+    margin-top: 50px;
+    margin-left: 80px;
+    padding: 5px;
+    font-size: 20px;
+    border-radius: 10px;
+    background-color: chocolate;
+    border: 2px solid chocolate;
+    color: whitesmoke;
+}
