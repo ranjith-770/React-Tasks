@@ -1,15 +1,18 @@
 import React from 'react'
-import Card from './card'
+import Employeecard  from './Employeecard'
 import './style.css'
-import Card2 from './Card2'
-import Card3 from './Card3'
+
 const App = () => {
   
   return (
-    <div>
-      <Card />
-      <Card2 />
-      <Card3 />
+    <div className='container'>
+      <h1>Employee Directory</h1>
+
+      <div className='cards'>
+        <Employeecard name="Naveen" role="FullStack Developer" salary="55000" isActive={true} />
+        <Employeecard name="Dinesh" role="UI/UX Designer" salary="40000" isActive={false} />
+        <Employeecard name="Gokul" role="Backend Developer" salary="45000" isActive={true} />
+      </div>
     </div>
   )
 }
